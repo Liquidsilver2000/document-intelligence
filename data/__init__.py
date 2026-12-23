@@ -1,0 +1,1 @@
+"""Fictional document generation package."""

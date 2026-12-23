@@ -1,0 +1,38 @@
+# Environments and local secrets
+.venv/
+venv/
+.env
+.env.*
+*.pem
+*.key
+
+# Python caches and tooling
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Generated data and fitted artifacts
+data/*.csv
+data/*.parquet
+artifacts/
+models/
+*.pkl
+*.joblib
+
+# App/browser test output
+playwright-report/
+test-results/
+pytest-cache-files-*/
+streamlit.log
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

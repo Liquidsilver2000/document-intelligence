@@ -1,0 +1,19 @@
+[global]
+developmentMode = false
+showWarningOnDirectExecution = false
+
+[theme]
+base = "dark"
+backgroundColor = "#080C16"
+secondaryBackgroundColor = "#101827"
+primaryColor = "#42DCE8"
+textColor = "#F4F8FB"
+font = "sans serif"
+
+[server]
+headless = true
+runOnSave = false
+maxUploadSize = 10
+
+[browser]
+gatherUsageStats = false
