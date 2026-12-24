@@ -39,8 +39,33 @@ st.set_page_config(
 )
 st.markdown("""<style>
 [data-testid="stMainBlockContainer"]{padding-top:3.75rem!important}
-.simulation-label{display:inline-flex;align-items:center;width:fit-content;max-width:100%;color:#42DCE8;background:rgba(66,220,232,.08);border:1px solid rgba(66,220,232,.35);border-radius:999px;padding:7px 16px;font-size:11px;line-height:1.4;font-weight:700;letter-spacing:1.25px;text-transform:uppercase;white-space:normal;overflow-wrap:anywhere;margin:0 0 20px}
-h1{color:#F8FAFC!important;font-size:clamp(24px,4vw,44px)!important;font-weight:800!important;line-height:1.18!important;margin:0 0 8px!important;max-width:980px}
+.simulation-label {
+    display:inline-flex;
+    align-items:center;
+    width:fit-content;
+    max-width:100%;
+    color:#42DCE8;
+    background:rgba(66,220,232,.08);
+    border:1px solid rgba(66,220,232,.35);
+    border-radius:999px;
+    padding:7px 16px;
+    font-size:11px;
+    line-height:1.4;
+    font-weight:700;
+    letter-spacing:1.25px;
+    text-transform:uppercase;
+    white-space:normal;
+    overflow-wrap:anywhere;
+    margin:0 0 20px;
+}
+h1 {
+    color:#F8FAFC!important;
+    font-size:clamp(24px,4vw,44px)!important;
+    font-weight:800!important;
+    line-height:1.18!important;
+    margin:0 0 8px!important;
+    max-width:980px;
+}
 </style>""",unsafe_allow_html=True)
 st.markdown(
     """

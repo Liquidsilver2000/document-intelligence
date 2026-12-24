@@ -6,9 +6,11 @@ from pathlib import Path
 
 from streamlit.testing.v1 import AppTest
 
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
+
 
 def make_app() -> AppTest:
-    return AppTest.from_file("app.py", default_timeout=120).run()
+    return AppTest.from_file(str(PROJECT_ROOT / "app.py"), default_timeout=120).run()
 
 
 def control(app: AppTest, kind: str, key: str):
@@ -31,7 +33,9 @@ def test_default_dashboard_is_populated_without_exceptions():
     assert not app.exception
     assert app.title[0].value == "Document Intelligence"
     assert [metric.value for metric in app.metric] == ["71.33%", "92.06%", "0.917", "97.67%"]
-    assert "Synthetic demonstration" in all_text(app)
+    rendered_text = all_text(app).casefold()
+    assert "synthetic demonstration" in rendered_text
+    assert "educational simulation" in rendered_text
     assert "Fixed documents · seed 42 · 900 records · 300 held out · cutoff 0.60" in all_text(app)
 
 
