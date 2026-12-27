@@ -8,6 +8,10 @@ This standalone Streamlit project explores the trade-off with 900 fictional invo
 
 ![Document Intelligence dashboard](assets/screenshots/dashboard.png)
 
+
+![Analytical workflow](assets/screenshots/02_analytical_workflow.png)
+
+*Analytical workflow: representative analytical results from the application.*
 ## Start with the guided experiment
 
 1. Launch the populated dashboard and select **Open guided experiment** or **5 · Compare**.
@@ -159,3 +163,5 @@ document-intelligence/
 - Numeric dates with both components at most 12 are ambiguous and intentionally left unnormalized.
 - Missing truth and missing extraction both count as an exact match; present-only rates are reported to make this convention visible.
 - Accepted accuracy can be unstable when the accepted subset is small. It must be read with coverage, review count, and overall macro F1.
+
+![Guided experiment comparison](assets/screenshots/experiment.png)
